@@ -1,0 +1,228 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+<world name="uneven_field">
+  <physics name="1ms" type="ignored">
+    <max_step_size>0.001</max_step_size>
+    <real_time_factor>1.0</real_time_factor>
+    <real_time_update_rate>1000</real_time_update_rate>
+  </physics>
+
+  <plugin filename="gz-sim-physics-system"
+          name="gz::sim::systems::Physics"/>
+  <plugin filename="gz-sim-user-commands-system"
+          name="gz::sim::systems::UserCommands"/>
+  <plugin filename="gz-sim-scene-broadcaster-system"
+          name="gz::sim::systems::SceneBroadcaster"/>
+  <plugin filename="gz-sim-imu-system"
+          name="gz::sim::systems::Imu"/>
+
+  <model name="ground_plane">
+    <static>true</static>
+    <link name="ground">
+      <collision name="collision">
+        <geometry><plane><normal>0 0 1</normal>
+        <size>100 100</size></plane></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><plane><normal>0 0 1</normal>
+        <size>100 100</size></plane></geometry>
+        <material>
+          <ambient>0.42 0.32 0.20 1</ambient>
+          <diffuse>0.52 0.40 0.26 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+  <light type="directional" name="sun">
+    <cast_shadows>true</cast_shadows>
+    <pose>0 0 10 0 0 0</pose>
+    <diffuse>0.8 0.8 0.8 1</diffuse>
+    <specular>0.2 0.2 0.2 1</specular>
+    <direction>-0.5 0.1 -0.9</direction>
+  </light>
+<model name="uneven_soil"><static>true</static>
+    <link name="soil_patch_1">
+      <pose>-1.2 -0.9 0.035 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>0.45 0.45 0.07</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>0.45 0.45 0.07</size></box></geometry>
+        <material>
+          <ambient>0.48 0.34 0.20 1</ambient>
+          <diffuse>0.48 0.34 0.20 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="soil_patch_2">
+      <pose>-1.2 0.0 0.055 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>0.4 0.45 0.11</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>0.4 0.45 0.11</size></box></geometry>
+        <material>
+          <ambient>0.48 0.34 0.20 1</ambient>
+          <diffuse>0.48 0.34 0.20 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="soil_patch_3">
+      <pose>-1.2 0.9 0.025 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>0.45 0.4 0.05</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>0.45 0.4 0.05</size></box></geometry>
+        <material>
+          <ambient>0.48 0.34 0.20 1</ambient>
+          <diffuse>0.48 0.34 0.20 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="soil_patch_4">
+      <pose>-0.6 -0.9 0.045 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>0.4 0.4 0.09</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>0.4 0.4 0.09</size></box></geometry>
+        <material>
+          <ambient>0.48 0.34 0.20 1</ambient>
+          <diffuse>0.48 0.34 0.20 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="soil_patch_5">
+      <pose>-0.6 0.9 0.04 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>0.45 0.45 0.08</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>0.45 0.45 0.08</size></box></geometry>
+        <material>
+          <ambient>0.48 0.34 0.20 1</ambient>
+          <diffuse>0.48 0.34 0.20 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="soil_patch_6">
+      <pose>0.0 -0.9 0.03 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>0.45 0.4 0.06</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>0.45 0.4 0.06</size></box></geometry>
+        <material>
+          <ambient>0.48 0.34 0.20 1</ambient>
+          <diffuse>0.48 0.34 0.20 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="soil_patch_7">
+      <pose>0.0 0.9 0.06 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>0.4 0.45 0.12</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>0.4 0.45 0.12</size></box></geometry>
+        <material>
+          <ambient>0.48 0.34 0.20 1</ambient>
+          <diffuse>0.48 0.34 0.20 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="soil_patch_8">
+      <pose>0.6 -0.9 0.05 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>0.45 0.4 0.1</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>0.45 0.4 0.1</size></box></geometry>
+        <material>
+          <ambient>0.48 0.34 0.20 1</ambient>
+          <diffuse>0.48 0.34 0.20 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="soil_patch_9">
+      <pose>0.6 0.0 0.025 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>0.4 0.45 0.05</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>0.4 0.45 0.05</size></box></geometry>
+        <material>
+          <ambient>0.48 0.34 0.20 1</ambient>
+          <diffuse>0.48 0.34 0.20 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="soil_patch_10">
+      <pose>0.6 0.9 0.045 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>0.45 0.4 0.09</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>0.45 0.4 0.09</size></box></geometry>
+        <material>
+          <ambient>0.48 0.34 0.20 1</ambient>
+          <diffuse>0.48 0.34 0.20 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="soil_patch_11">
+      <pose>1.2 -0.9 0.04 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>0.4 0.45 0.08</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>0.4 0.45 0.08</size></box></geometry>
+        <material>
+          <ambient>0.48 0.34 0.20 1</ambient>
+          <diffuse>0.48 0.34 0.20 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="soil_patch_12">
+      <pose>1.2 0.0 0.06 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>0.45 0.4 0.12</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>0.45 0.4 0.12</size></box></geometry>
+        <material>
+          <ambient>0.48 0.34 0.20 1</ambient>
+          <diffuse>0.48 0.34 0.20 1</diffuse>
+        </material>
+      </visual>
+    </link>
+
+    <link name="soil_patch_13">
+      <pose>1.2 0.9 0.03 0 0 0</pose>
+      <collision name="collision">
+        <geometry><box><size>0.4 0.45 0.06</size></box></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><box><size>0.4 0.45 0.06</size></box></geometry>
+        <material>
+          <ambient>0.48 0.34 0.20 1</ambient>
+          <diffuse>0.48 0.34 0.20 1</diffuse>
+        </material>
+      </visual>
+    </link>
+</model>
+</world>
+</sdf>

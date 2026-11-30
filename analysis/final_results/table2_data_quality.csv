@@ -1,0 +1,9 @@
+indicator,value
+Total CSV files,68
+Nonempty files,67
+Empty files,1
+Recordings <=180 seconds,51
+Recordings >180 seconds,16
+Files with nonfinite values,0
+Overlapping position-IMU candidates,7
+Furrowed Tripod synchronized pairs,0

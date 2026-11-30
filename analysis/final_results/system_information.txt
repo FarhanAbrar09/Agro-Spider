@@ -1,0 +1,30 @@
+===== AGRO-SPIDER SYSTEM INFORMATION =====
+Tue Nov 24 02:38:46 PM +06 2026
+
+===== OPERATING SYSTEM =====
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.4 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+
+===== ROS DISTRIBUTION =====
+jazzy
+
+===== GAZEBO VERSION =====
+Gazebo Sim, version 8.15.0
+Copyright (C) 2018 Open Source Robotics Foundation.
+Released under the Apache 2.0 License.
+
+
+===== PYTHON VERSION =====
+Python 3.12.3
+
+===== RESEARCH LIBRARIES =====
+NumPy: 1.26.4
+Matplotlib: 3.6.3
+
+===== ROBOT CONTROLLERS =====
+agro_spider_controller  joint_trajectory_controller/JointTrajectoryController  active
+joint_state_broadcaster joint_state_broadcaster/JointStateBroadcaster          active

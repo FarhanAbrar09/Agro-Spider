@@ -1,0 +1,31 @@
+# ROS 2 generated files
+build/
+install/
+log/
+
+# Python temporary files
+__pycache__/
+*.pyc
+*.pyo
+
+# ZIP and compressed backups
+*.zip
+*.tar.gz
+
+# Temporary files
+*.tmp
+*.swp
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Simulator cache
+.gz/
+.gazebo/
+
+# Operating system files
+.DS_Store
+Thumbs.db

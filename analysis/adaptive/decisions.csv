@@ -1,0 +1,3 @@
+timestamp,samples,max_tilt_deg,max_gyro_rad_s,selected_gait,executed,exit_code
+2026-11-24 14:12:42,392,0.0,0.0,TRIPOD,False,
+2026-11-24 14:13:42,386,0.0,0.0,TRIPOD,True,0

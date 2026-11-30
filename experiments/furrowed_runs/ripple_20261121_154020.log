@@ -1,0 +1,40 @@
+Neutral posture
+RIPPLE CYCLE 1
+Lift ripple pair (1, 4)
+Swing ripple pair (1, 4)
+Lower ripple pair (1, 4)
+Lift ripple pair (2, 5)
+Swing ripple pair (2, 5)
+Lower ripple pair (2, 5)
+Lift ripple pair (3, 6)
+Swing ripple pair (3, 6)
+Lower ripple pair (3, 6)
+Return final ripple pair
+RIPPLE CYCLE 2
+Lift ripple pair (1, 4)
+Swing ripple pair (1, 4)
+Lower ripple pair (1, 4)
+Lift ripple pair (2, 5)
+Swing ripple pair (2, 5)
+Lower ripple pair (2, 5)
+Lift ripple pair (3, 6)
+Swing ripple pair (3, 6)
+Lower ripple pair (3, 6)
+Return final ripple pair
+RIPPLE CYCLE 3
+Lift ripple pair (1, 4)
+Swing ripple pair (1, 4)
+Lower ripple pair (1, 4)
+Lift ripple pair (2, 5)
+Swing ripple pair (2, 5)
+Lower ripple pair (2, 5)
+Lift ripple pair (3, 6)
+Swing ripple pair (3, 6)
+Lower ripple pair (3, 6)
+Return final ripple pair
+CYCLE COMPLETED
+Start: (1.4378345532271503e-08, 1.3546113277247742e-16, 0.3497454618305764)
+End: (1.4378345532271503e-08, 1.3546113277247742e-16, 0.3497454618305764)
+Delta X: 0.0 m
+Delta Y: 0.0 m
+Delta Z: 0.0 m

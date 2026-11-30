@@ -1,0 +1,8 @@
+test,expected,observed,status
+Synthetic stable state,TRIPOD,TRIPOD,PASS
+Synthetic moderate tilt,RIPPLE,RIPPLE,PASS
+Synthetic high tilt,WAVE,WAVE,PASS
+Synthetic unsafe tilt,HOLD,HOLD,PASS
+Synthetic high angular velocity,HOLD,HOLD,PASS
+Live stable IMU evaluation,TRIPOD,TRIPOD,PASS
+Offline Tripod IMU replay,TRIPOD/RIPPLE,TRIPOD/RIPPLE,PASS

@@ -1,0 +1,9 @@
+experiment,position_file,imu_file,overlap_start_s,overlap_end_s,overlap_duration_s,status
+uneven_tripod,uneven_20261121_115118.csv,imu_uneven_20261121_115119.csv,507.12,531.23,24.11,OVERLAP_CANDIDATE
+uneven_wave,uneven_20261121_123738.csv,imu_uneven_20261121_123740.csv,1412.58,1473.77,61.19,OVERLAP_CANDIDATE
+uneven_ripple,uneven_20261121_124125.csv,imu_uneven_20261121_124126.csv,1575.71,1612.87,37.16,OVERLAP_CANDIDATE
+uneven_crab,uneven_20261121_130515.csv,imu_uneven_20261121_130516.csv,2362.8,2439.657,76.857,OVERLAP_CANDIDATE
+furrowed_tripod,furrowed_20261121_153806.csv,imu_furrowed_20261121_153807.csv,4180.2,1944.558,0,NO_OVERLAP
+furrowed_wave,furrowed_20261121_153846.csv,imu_furrowed_20261121_153847.csv,1951.34,2014.44,63.1,OVERLAP_CANDIDATE
+furrowed_ripple,furrowed_20261121_154020.csv,imu_furrowed_20261121_154021.csv,2018.69,2054.799,36.109,OVERLAP_CANDIDATE
+furrowed_crab,furrowed_20261121_154115.csv,imu_furrowed_20261121_154115.csv,2058.38,2137.215,78.835,OVERLAP_CANDIDATE

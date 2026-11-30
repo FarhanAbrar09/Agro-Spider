@@ -1,0 +1,8 @@
+terrain,gait,cycles,forward_displacement_m,lateral_displacement_m,status
+Flat,Optimized Tripod,3,0.26071,-0.00761,Recorded locomotion
+Flat,Modified Wave,3,0.01635,0.0006,Limited movement
+Flat,Modified Ripple,3,0.01528,0.00055,Limited movement
+Uneven,Original Tripod,3,0.27032,-0.03212,Preliminary recording
+Uneven,Wave,3,0.00013,-5e-05,Negligible movement
+Uneven,Ripple,3,7e-05,-9e-05,Negligible movement
+Uneven,Crab Walk,3,9e-05,-0.0001,Lateral locomotion unsuccessful

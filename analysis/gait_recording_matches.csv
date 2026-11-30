@@ -1,0 +1,17 @@
+terrain,gait,log,recording_type,matched_csv,status
+uneven,crab,crab_final.log,position,,NO_MATCH
+uneven,crab,crab_final.log,imu,,NO_MATCH
+uneven,ripple,ripple_20261121_124125.log,position,uneven_20261121_124125.csv,SINGLE_TIMESTAMP_CANDIDATE
+uneven,ripple,ripple_20261121_124125.log,imu,,NO_MATCH
+uneven,tripod,tripod_20261121_115118.log,position,uneven_20261121_115118.csv,SINGLE_TIMESTAMP_CANDIDATE
+uneven,tripod,tripod_20261121_115118.log,imu,,NO_MATCH
+uneven,wave,wave_20261121_123737.log,position,,NO_MATCH
+uneven,wave,wave_20261121_123737.log,imu,,NO_MATCH
+furrowed,crab,crab_20261121_154114.log,position,furrowed_20261121_154020.csv,SINGLE_TIMESTAMP_CANDIDATE
+furrowed,crab,crab_20261121_154114.log,imu,imu_furrowed_20261121_154021.csv,SINGLE_TIMESTAMP_CANDIDATE
+furrowed,ripple,ripple_20261121_154020.log,position,furrowed_20261121_154020.csv,AMBIGUOUS_MULTIPLE_CANDIDATES
+furrowed,ripple,ripple_20261121_154020.log,imu,imu_furrowed_20261121_153847.csv,SINGLE_TIMESTAMP_CANDIDATE
+furrowed,tripod,tripod_20261121_153806.log,position,furrowed_20261121_153806.csv,SINGLE_TIMESTAMP_CANDIDATE
+furrowed,tripod,tripod_20261121_153806.log,imu,,NO_MATCH
+furrowed,wave,wave_20261121_153846.log,position,furrowed_20261121_153846.csv,AMBIGUOUS_MULTIPLE_CANDIDATES
+furrowed,wave,wave_20261121_153846.log,imu,imu_furrowed_20261121_153807.csv,SINGLE_TIMESTAMP_CANDIDATE
